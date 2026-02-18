@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Trabajo-final</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_home">Bienvenido a Cinépolis</string>
+
+    <string name="home">Página principal</string>
+    <string name="entradas">Mis entradas</string>
+    <string name="peliculas_titulo">Ver películas</string>
+    <string name="peliculas">Películas en cartelera</string>
+    <string name="cines">Nuestros cines</string>
+    <string name="funciones">Funciones por película</string>
+    <string name="butacas">Butacas por función</string>
+</resources>

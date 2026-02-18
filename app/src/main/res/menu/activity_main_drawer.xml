@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/logo"
+            android:title="@string/home" />
+        <item
+            android:id="@+id/nav_entradas"
+            android:icon="@drawable/entrada"
+            android:title="@string/entradas" />
+    </group>
+
+    <item android:title="@string/peliculas_titulo">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/nav_peliculas"
+                    android:icon="@drawable/pelicula"
+                    android:title="@string/peliculas" />
+                <item
+                    android:id="@+id/nav_cines"
+                    android:icon="@drawable/cine"
+                    android:title="@string/cines" />
+                <item
+                    android:id="@+id/nav_funciones"
+                    android:icon="@drawable/funcion"
+                    android:title="@string/funciones" />
+                <item
+                    android:id="@+id/nav_butacas"
+                    android:icon="@drawable/butaca"
+                    android:title="@string/butacas" />
+            </group>
+        </menu>
+    </item>
+</menu>

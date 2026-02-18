@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.usil.trabajo_final.ui.home.HomeFragment"
+        android:label="@string/menu_home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/nav_peliculas"
+        android:name="com.usil.trabajo_final.ui.peliculas.PeliculasFragment"
+        android:label="@string/peliculas"
+        tools:layout="@layout/fragment_peliculas" />
+
+    <fragment
+        android:id="@+id/nav_entradas"
+        android:name="com.usil.trabajo_final.ui.entradas.EntradasFragment"
+        android:label="@string/entradas"
+        tools:layout="@layout/fragment_entradas" />
+
+    <fragment
+        android:id="@+id/nav_cines"
+        android:name="com.usil.trabajo_final.ui.cines.CinesFragment"
+        android:label="@string/cines"
+        tools:layout="@layout/fragment_cines" />
+
+    <fragment
+        android:id="@+id/nav_funciones"
+        android:name="com.usil.trabajo_final.ui.funciones.FuncionesFragment"
+        android:label="@string/funciones"
+        tools:layout="@layout/fragment_funciones" />
+
+    <fragment
+        android:id="@+id/nav_butacas"
+        android:name="com.usil.trabajo_final.ui.butacas.ButacasFragment"
+        android:label="@string/butacas"
+        tools:layout="@layout/fragment_butacas" />
+
+</navigation>
