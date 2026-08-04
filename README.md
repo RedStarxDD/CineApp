@@ -14,14 +14,13 @@ CineExpress App es una aplicación Android enfocada en la experiencia de cine, d
 - 🧭 Navegación por secciones con menú lateral.
 
 ## 🧰 Stack Tecnológico
-- 📱 **Plataforma:** Android (SDK 28+).
+- 📱 **Plataforma:** Android.
 - 💻 **Lenguaje principal:** Kotlin.
 - 🏗️ **Arquitectura UI:** Fragments + ViewModel + ViewBinding.
 - 🔀 **Navegación:** Navigation Component.
 - 🌍 **Red/API:** Retrofit + Gson Converter.
-- 🗃️ **Persistencia local:** SharedPreferences y componentes DAO/SQLite.
+- 🗃️ **Persistencia local:** SharedPreferences y SQLite.
 - 🎨 **UI:** Material Design + XML layouts.
-- ⚙️ **Build system:** Gradle (Kotlin DSL).
 
 ## 🔄 Flujo general
 1. 👋 El usuario abre la aplicación e ingresa desde la pantalla principal.
@@ -38,11 +37,6 @@ CineExpress App es una aplicación Android enfocada en la experiencia de cine, d
 - `app/src/main/java/com/usil/trabajo_final/database`: cliente API, DAOs y utilidades de datos.
 - `app/src/main/java/com/usil/trabajo_final/model`: modelos de dominio.
 - `app/src/main/res`: layouts, recursos visuales, navegación y valores.
-
-## 📌 Notas relevantes
-- 📶 La aplicación depende de conectividad para operaciones con servicios remotos.
-- 🔒 El proyecto declara varios permisos de Android relacionados con red, ubicación y llamadas.
-- 🧪 Incluye estructura base para pruebas unitarias e instrumentadas.
 
 ## 🚀 Estado
 Proyecto académico/funcional en evolución, con base sólida para seguir ampliando funcionalidades del flujo de compra y gestión de entradas.
